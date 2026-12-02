@@ -12,9 +12,9 @@ from PyQt6 import QtCore, QtGui, QtWidgets
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
         MainWindow.setObjectName("MainWindow")
-        MainWindow.resize(350, 210)
-        MainWindow.setMinimumSize(QtCore.QSize(350, 210))
-        MainWindow.setMaximumSize(QtCore.QSize(350, 210))
+        MainWindow.resize(350, 220)
+        MainWindow.setMinimumSize(QtCore.QSize(350, 220))
+        MainWindow.setMaximumSize(QtCore.QSize(350, 220))
         self.centralwidget = QtWidgets.QWidget(parent=MainWindow)
         self.centralwidget.setObjectName("centralwidget")
         self.VotingLabel = QtWidgets.QLabel(parent=self.centralwidget)
@@ -37,6 +37,10 @@ class Ui_MainWindow(object):
         self.SaveButton = QtWidgets.QPushButton(parent=self.centralwidget)
         self.SaveButton.setGeometry(QtCore.QRect(120, 120, 93, 28))
         self.SaveButton.setObjectName("SaveButton")
+        self.TextLabel = QtWidgets.QLabel(parent=self.centralwidget)
+        self.TextLabel.setGeometry(QtCore.QRect(100, 150, 131, 20))
+        self.TextLabel.setAlignment(QtCore.Qt.AlignmentFlag.AlignCenter)
+        self.TextLabel.setObjectName("TextLabel")
         MainWindow.setCentralWidget(self.centralwidget)
         self.menubar = QtWidgets.QMenuBar(parent=MainWindow)
         self.menubar.setGeometry(QtCore.QRect(0, 0, 350, 26))
@@ -57,13 +61,5 @@ class Ui_MainWindow(object):
         self.JaneButton.setText(_translate("MainWindow", "Jane"))
         self.JohnButton.setText(_translate("MainWindow", "John"))
         self.SaveButton.setText(_translate("MainWindow", "Submit"))
+        self.TextLabel.setText(_translate("MainWindow", "Use your 5 digit ID"))
 
-
-if __name__ == "__main__":
-    import sys
-    app = QtWidgets.QApplication(sys.argv)
-    MainWindow = QtWidgets.QMainWindow()
-    ui = Ui_MainWindow()
-    ui.setupUi(MainWindow)
-    MainWindow.show()
-    sys.exit(app.exec())

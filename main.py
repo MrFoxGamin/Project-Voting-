@@ -1,6 +1,10 @@
 from logic import *
 
-def main():
+def main() -> None:
+    '''
+    Main function to run the application.
+    :return: None
+    '''
     application = QApplication([])
     window = Logic()
     window.show()

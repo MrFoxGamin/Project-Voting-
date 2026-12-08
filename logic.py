@@ -4,12 +4,20 @@ import csv
 
 
 class Logic(QMainWindow, Ui_MainWindow):
-    def __init__(self):
+    def __init__(self) -> None:
+        '''
+        Logic class to handle the voting application logic. Sets up the UI and connects the save button to the save_vote method.
+        :return: None
+        '''
         super().__init__()
         self.setupUi(self)
         self.SaveButton.clicked.connect(self.save_vote)
 
-    def save_vote(self):
+    def save_vote(self) -> None:
+        '''
+        Method to save the vote. Validates the voter ID, checks if the voter has already voted, and saves the vote to a CSV file.
+        :return: None
+        '''
         voter_id = self.IDInput.text().strip()
         try:
             int(voter_id)
